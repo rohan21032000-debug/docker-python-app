@@ -1,4 +1,4 @@
 def main():
-      print("Hello, this is a Python app running in Docker!")
+      print("New feature added!")
 if __name__ == "__main__":
     main() 
